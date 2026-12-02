@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org">
+<suite name="QA_Test_Allure_Suite" verbose="1">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="UI_And_API_Tests">
+        <classes>
+            <class name="tests.GoogleSearchTest"/>
+            <class name="tests.FundTransferTest"/>
+        </classes>
+    </test>
+</suite>
