@@ -17,8 +17,7 @@ import java.io.ByteArrayInputStream;
 
 public class FundTransferTest extends BaseTest {
 
-    @Test(description = "Verify E2E User Registration, Account Creation, and Fund Transfer")
-    @Description("Registers a dynamic user, opens a savings account, and validates an internal fund transfer.")
+    @Test(groups = {"smoke"}, description = "Verify E2E User Registration, Account Creation, and Fund Transfer")
     public void verifyEndToEndFundTransfer() {
         String dynamicUser = "qa_" + System.currentTimeMillis();
         addScreenshot("Step 1: Opened ParaBank Homepage");
